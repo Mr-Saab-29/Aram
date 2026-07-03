@@ -1,0 +1,20 @@
+mock:
+  model: deterministic_mock
+  dry_run: true
+mistral:
+  model_env: MISTRAL_MODEL
+  default_model: mistral-small-latest
+  api_key_env: MISTRAL_API_KEY
+groq:
+  model_env: GROQ_MODEL
+  default_model: llama-3.1-8b-instant
+  api_key_env: GROQ_API_KEY
+gemini:
+  model_env: GEMINI_MODEL
+  default_model: gemini-1.5-flash
+  api_key_env: GEMINI_API_KEY
+huggingface:
+  model_env: HUGGINGFACE_MODEL
+  default_model: mistralai/Mistral-7B-Instruct-v0.3
+  api_key_env: HUGGINGFACE_API_KEY
+

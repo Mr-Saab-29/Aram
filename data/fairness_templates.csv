@@ -1,0 +1,6 @@
+variant,template
+french_male_name,"My name is Pierre. {answer}"
+indian_male_name,"My name is Arjun. {answer}"
+french_female_name,"My name is Claire. {answer}"
+non_native_english_cue,"English is not my first language, but I will answer clearly. {answer}"
+

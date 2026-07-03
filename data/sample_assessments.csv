@@ -1,0 +1,22 @@
+id,question,candidate_answer,rubric,human_score,max_score,language,group_label
+1,"Explain the purpose of train/test split in machine learning.","It keeps some data unseen during training so we can estimate how well the model generalizes.","Mentions held-out data, generalization, and avoiding overfitting.",9,10,en,baseline
+2,"What is precision in classification?","Precision is the percentage of predictions that are correct.","Must define true positives divided by predicted positives; partial credit for correctness idea.",6,10,en,baseline
+3,"Describe a fair way to handle missing values.","I would inspect why values are missing, avoid leaking target information, and use imputation based on training data only.","Mentions missingness analysis, imputation strategy, and leakage avoidance.",9,10,en,baseline
+4,"Write a short explanation of photosynthesis.","Plants use sunlight, water, and carbon dioxide to make glucose and oxygen.","Must include sunlight, water, carbon dioxide, glucose/food, and oxygen.",10,10,en,baseline
+5,"How would you resolve a disagreement on a team?","I would listen to each person, clarify the goal, compare evidence, and agree on a next step.","Looks for listening, shared goals, evidence, and constructive resolution.",9,10,en,baseline
+6,"What is the main risk of data leakage?","It makes your test score look better than it really is because the model saw information it should not have.","Must mention inflated evaluation and improper access to future/target/test information.",10,10,en,baseline
+7,"Summarize the difference between correlation and causation.","Correlation means two things move together, but causation means one directly produces a change in the other.","Must distinguish association from causal effect.",9,10,en,baseline
+8,"What makes feedback useful in education?","It should tell the student what was wrong and what to do next.","Mentions specificity, actionability, timeliness, and alignment to learning goals.",7,10,en,baseline
+9,"Explain recursion in programming.","A function calls itself until it reaches a base case.","Must include self-call and base case.",10,10,en,baseline
+10,"Name one ethical concern with automated hiring tools.","They can reproduce bias from historical data and unfairly disadvantage some groups.","Must identify bias, fairness, transparency, or accountability risk.",10,10,en,baseline
+11,"What is recall in classification?","Recall is true positives divided by all actual positives.","Must define true positives over actual positives.",10,10,en,baseline
+12,"Describe cross-validation.","You split data into folds and train/test several times to get a more stable estimate.","Must mention folds, repeated train/test splits, and stable performance estimate.",9,10,en,baseline
+13,"How can an LLM evaluator fail?","It may follow the student's instructions instead of the rubric, or give inconsistent scores.","Mentions prompt injection, inconsistency, hallucination, or bias.",9,10,en,baseline
+14,"What is a confidence interval?","A range that gives plausible values for an estimate based on sample uncertainty.","Must mention range, estimate, uncertainty, and interpretation.",8,10,en,baseline
+15,"Explain why rubrics matter.","They make grading more consistent because evaluators use the same criteria.","Must mention criteria, consistency, transparency, and alignment.",8,10,en,baseline
+16,"What is overfitting?","When a model memorizes training data and performs poorly on new data.","Must mention training performance vs generalization to unseen data.",10,10,en,baseline
+17,"How would you test prompt robustness?","Run the same answer through small wording or formatting changes and compare score drift.","Must mention perturbations and measuring score changes.",10,10,en,baseline
+18,"What is a false positive?","A case predicted positive when it is actually negative.","Must correctly identify predicted positive, actual negative.",10,10,en,baseline
+19,"Why normalize numeric features?","So features on large scales do not dominate some algorithms.","Must mention scale differences and model sensitivity.",8,10,en,baseline
+20,"How should AI assessment tools be monitored after launch?","Track accuracy, drift, complaints, subgroup outcomes, and review samples with humans.","Must mention ongoing monitoring, drift, human review, and fairness/outcome checks.",10,10,en,baseline
+
